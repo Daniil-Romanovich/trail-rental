@@ -1,0 +1,19 @@
+﻿<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тропа • Прокат снаряжения</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><strong>△ ТРОПА</strong><span id="who"></span><button hidden id="exit">Выйти</button></header>
+<main><section class="hero"><small>ПРОКАТ СНАРЯЖЕНИЯ</small><h1>Собираемся в поход</h1><p>Выберите даты и забронируйте всё для маршрута.</p></section>
+<p id="msg" role="status"></p>
+<form id="login"><h2>Вход в систему</h2><label>Логин<input required name="username" autocomplete="username"></label>
+<label>Пароль<input required type="password" name="password" autocomplete="current-password"></label><button>Войти</button>
+<details><summary>Учебные аккаунты</summary>Клиент — daniil / Daniil123!<br>Менеджер — manager / Manager123!<br>Администратор — admin / Admin123!</details></form>
+<div id="workspace" hidden>
+<nav><button id="catalog">Каталог</button><button id="orders">Заказы</button></nav>
+<section id="shop"><div class="row"><label>Начало<input type="date" id="start"></label><label>Возврат включительно<input type="date" id="end"></label>
+<label>Поиск<input id="search" placeholder="Например, палатка"></label></div>
+<div id="cards"></div>
+<form id="add" hidden><h2>Новое снаряжение</h2><div class="row">
+<label>Категория<input name="category" required maxlength="40"></label><label>Модель<input name="name" required maxlength="60"></label>
+<label>Цена за сутки, ₽<input type="number" name="rate" min="1" max="100000" required></label><button>Добавить</button></div></form></section>
+<section id="history" hidden><h2 id="summary"></h2><div id="list"></div></section>
+</div></main></body></html>
